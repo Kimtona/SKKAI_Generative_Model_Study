@@ -13,6 +13,7 @@
 - **주차별 학습량:** 강의 3편 (4주차는 2편)
 - **주요 주제:** Autoregressive Model, VAE, Normalizing Flow, GAN, Energy-Based Model, Diffusion Model, Flow Matching
 - **진행 방식:** 매회 강의를 나누어 공부하고, 발표와 토론 내용을 기록합니다.
+- **온라인 참여:** 온라인 참여자는 원활한 소통을 위해 카메라를 켜는 것을 원칙으로 합니다.
 
 강의 학습은 KAIST 성민혁 교수님의 **AIC313/CS378: Introduction to Generative Models (Fall 2026)** 를 중심으로 진행합니다.
 
