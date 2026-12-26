@@ -48,7 +48,7 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center" rowspan="3">1주차<br>1/23</td>
+      <td align="center" rowspan="3">1주차<br>(1/23)</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=ebekKZD6mEk">Probability Background</a></td>
       <td align="center">lec_2</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRRENQanpxbzlweVJybWhJVk4yMlN3NEFTWnBqLXNHcE1hNkZxWExkZFNUZmpjP2U9UGw1dzdX&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sea3c3ec2daa34672b9a1215376d92c38&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
@@ -68,7 +68,7 @@
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="3">2주차<br>1/30</td>
+      <td align="center" rowspan="3">2주차<br>(1/30)</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=tH7cP0zGIH4">Variational Autoencoders 2</a></td>
       <td align="center">lec_5</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQVY5NDRoNXBMUFNaZEQ3bW83cDZwR0FkZVBXdHNCV3lNVFVDUEFEWlgwY2VVP2U9UFljT3d3&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s218ef71592e649cf9743ee6a3ba7aa46&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
@@ -88,7 +88,7 @@
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="3">3주차<br>2/6</td>
+      <td align="center" rowspan="3">3주차<br>(2/6)</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=e-jYlnBRXI0">Generative Adversarial Networks</a></td>
       <td align="center">lec_8</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQ1d5M3lSRVktcVNxeUU4UE5zdVc4NEFXV2NkMjFzbkdaeDZKQTMwRlNPRlNvP2U9ZjNTM1lW&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s917ccb968f114aaaac84f0f36cb96f38&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
@@ -108,7 +108,7 @@
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">4주차<br>2/13</td>
+      <td align="center" rowspan="2">4주차<br>(2/13)</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=5zN9cSBeqYc">Denoising Diffusion Probabilistic Models 1</a></td>
       <td align="center">lec_12</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQUw4TnkxZDctYVFvUTktQW81SGd4VkFmdDcwZmFPUGFGRTdKUzUwLUxtekp3P2U9c0VlWHFJ&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sb5dcf00bbf77429a843df80a391e0c55&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
@@ -122,7 +122,7 @@
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="3">5주차<br>2/20</td>
+      <td align="center" rowspan="3">5주차<br>(2/20)</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=NHqolGqioao">Score Matching and Diffusion Models</a></td>
       <td align="center">lec_14</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQWMzbHgzcjhIa1JMVGx3UW5SM01mZ0FmMTgtazRzV2pZUi1Xb0JnXy1PenhZP2U9dWJNU2dk&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s775cde1cc1af44e4b4e5c109d1dcc7e0&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
@@ -142,7 +142,7 @@
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="3">6주차<br>2/27</td>
+      <td align="center" rowspan="3">6주차<br>(2/27)</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=hQVuY7Tp55w">Flow Matching</a></td>
       <td align="center">lec_18</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRREE3dzdSM3JCblQ3MGppdzZPZzd6a0FSeGxybzB1bi1YR0Y0WnJ2YXRXVlhjP2U9dXBYMXBj&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sd10eefc0b0de4f67bd238b0e8e83bce4&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
