@@ -9,14 +9,14 @@
 ## 스터디 개요
 
 - **일시:** 미정
-- **주간 학습량:** 강의 2편 (총 8주)
+- **주간 학습량:** 1~7주차 강의 2편, 8주차 강의 3편
 - **주요 주제:** Autoregressive Model, VAE, Normalizing Flow, GAN, Energy-Based Model, Diffusion Model, Flow Matching
 - **진행 방식:** 매주 강의를 나누어 공부하고, 발표와 토론 내용을 기록합니다.
 
 강의 학습은 KAIST 성민혁 교수님의 **AIC313/CS378: Introduction to Generative Models (Fall 2026)** 를 중심으로 진행합니다.
 
 - **강의 계획:** https://generative-models.kaist.ac.kr/
-- **강의 영상:** https://www.youtube.com/@minhyuk_sung/videos
+- **강의 영상:** [YouTube 재생목록](https://www.youtube.com/watch?v=ebekKZD6mEk&list=PLBLrf00AoWag)
 - **교재:** Kevin P. Murphy, [Probabilistic Machine Learning: Advanced Topics](https://probml.github.io/pml-book/book2.html)
 
 ## 참가 인원
@@ -27,7 +27,7 @@
 
 ## 주차별 발표자
 
-`lecture` 열은 원 강의의 강의 번호이며, 제목을 누르면 강의 영상으로 이동합니다.
+강의 제목과 번호는 유튜브 재생목록을 따르며, 제목을 누르면 강의 영상으로 이동합니다. 재생목록에 없는 11강과 15강은 제외했습니다.
 
 <table align="center">
   <thead align="center">
@@ -50,7 +50,7 @@
       <td align="center" rowspan="2"><a href="lecture/week-01/">lecture/week-01/</a></td>
     </tr>
     <tr>
-      <td align="center"><a href="https://www.youtube.com/watch?v=9FvcuX99HOs">Autoregressive Model</a></td>
+      <td align="center"><a href="https://www.youtube.com/watch?v=9FvcuX99HOs">Autoregressive Models</a></td>
       <td align="center">lec_3</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQkJnSWNiYUNuUlQ1OWVyeWpQRV9xVEFZaEJBTlRRcDlrMDc1ckZwTjE2ZFlNP2U9WlpnVGhw&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s1b87804129684fd19f5eaf28cf13fa93&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
@@ -106,49 +106,55 @@
       <td align="center" rowspan="2"><a href="lecture/week-05/">lecture/week-05/</a></td>
     </tr>
     <tr>
-      <td align="center"><a href="https://www.youtube.com/watch?v=5zN9cSBeqYc">Diffusion Models 1</a></td>
+      <td align="center"><a href="https://www.youtube.com/watch?v=5zN9cSBeqYc">Denoising Diffusion Probabilistic Models 1</a></td>
       <td align="center">lec_12</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQUw4TnkxZDctYVFvUTktQW81SGd4VkFmdDcwZmFPUGFGRTdKUzUwLUxtekp3P2U9c0VlWHFJ&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sb5dcf00bbf77429a843df80a391e0c55&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
     </tr>
     <tr>
       <td align="center" rowspan="2">6주차</td>
-      <td align="center"><a href="https://www.youtube.com/watch?v=KbcGfOZuhtw">Diffusion Models 2</a></td>
+      <td align="center"><a href="https://www.youtube.com/watch?v=KbcGfOZuhtw">Denoising Diffusion Probabilistic Models 2</a></td>
       <td align="center">lec_13</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRRDFIUDJ1YVpCX1JwektMUVhrZnZpdkFTLUgxbnJ5NklCbmdEZk1JVl9IM2RjP2U9djB5UGJ4&amp;cid=60562023B6640282&amp;id=60562023B6640282%21saefd1cf59069467f9cca2d05e47ef8af&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
       <td align="center" rowspan="2"><a href="lecture/week-06/">lecture/week-06/</a></td>
     </tr>
     <tr>
-      <td align="center"><a href="https://www.youtube.com/watch?v=NHqolGqioao">Diffusion Models 3</a></td>
+      <td align="center"><a href="https://www.youtube.com/watch?v=NHqolGqioao">Score Matching and Diffusion Models</a></td>
       <td align="center">lec_14</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQWMzbHgzcjhIa1JMVGx3UW5SM01mZ0FmMTgtazRzV2pZUi1Xb0JnXy1PenhZP2U9dWJNU2dk&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s775cde1cc1af44e4b4e5c109d1dcc7e0&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
     </tr>
     <tr>
       <td align="center" rowspan="2">7주차</td>
-      <td align="center"><a href="https://www.youtube.com/watch?v=hQVuY7Tp55w">Flow Matching 1</a></td>
-      <td align="center">lec_18</td>
-      <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRREE3dzdSM3JCblQ3MGppdzZPZzd6a0FSeGxybzB1bi1YR0Y0WnJ2YXRXVlhjP2U9dXBYMXBj&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sd10eefc0b0de4f67bd238b0e8e83bce4&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
+      <td align="center"><a href="https://www.youtube.com/watch?v=ETeI5Hj3wjE">Conditional Generation / Latent Diffusion</a></td>
+      <td align="center">lec_16</td>
+      <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRRG5IZlV1SXBYdlJiVGdhekxLZE8wd0FadVhkS3BCNXFlQjVRVE5CbVJyQ0FBP2U9dVQ2djRU&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s2ef51de7952245efb4e06b32ca74ed30&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
       <td align="center" rowspan="2"><a href="lecture/week-07/">lecture/week-07/</a></td>
     </tr>
     <tr>
-      <td align="center">Flow Matching 2</td>
-      <td align="center">미정</td>
-      <td align="center">미정</td>
+      <td align="center"><a href="https://www.youtube.com/watch?v=G5ICvOwUUC4">VDMs / Diffusion in Continuous Time</a></td>
+      <td align="center">lec_17</td>
+      <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQW5oeHp1bEwxRlRxeUtLbnk5WTdvQ0FjRmhldEw2SVYzUE1RY1hCTUwybUhjP2U9Y3F4TmFC&amp;cid=60562023B6640282&amp;id=60562023B6640282%21see1c8727bd944e45ac8a2a7cbd63ba02&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">8주차</td>
-      <td align="center">Inference-Time Scaling</td>
+      <td align="center" rowspan="3">8주차</td>
+      <td align="center"><a href="https://www.youtube.com/watch?v=hQVuY7Tp55w">Flow Matching</a></td>
+      <td align="center">lec_18</td>
+      <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRREE3dzdSM3JCblQ3MGppdzZPZzd6a0FSeGxybzB1bi1YR0Y0WnJ2YXRXVlhjP2U9dXBYMXBj&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sd10eefc0b0de4f67bd238b0e8e83bce4&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
-      <td align="center">미정</td>
-      <td align="center">미정</td>
-      <td align="center" rowspan="2"><a href="lecture/week-08/">lecture/week-08/</a></td>
+      <td align="center" rowspan="3"><a href="lecture/week-08/">lecture/week-08/</a></td>
     </tr>
     <tr>
-      <td align="center"><a href="https://www.youtube.com/watch?v=QSlm1wOo0nY">Recent Topics / Course Wrap-up</a></td>
+      <td align="center"><a href="https://www.youtube.com/watch?v=H4htFfe5-CI">Diffusion and Flow Models – Summary</a></td>
+      <td align="center">lec_19</td>
+      <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQk5nVTZ3TktKVVFZM0s5NU1ZTkJmdEFmbU1rRlNVZXlaZUJ0Q1QyV1JMM1FvP2U9RlplSG9N&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sb04e814da23441548dcaf793183417ed&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
+      <td align="center">미정</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://www.youtube.com/watch?v=QSlm1wOo0nY">Advanced Topics &amp; Course Wrap-Up</a></td>
       <td align="center">lec_20</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRRER4aV9ZSUxwWVRiWGU2YnV3RGx6TEFYdExxa0dka0lTdUpWQjlCeEN6UzZJP2U9ekpNbkxn&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sd82fc6c3ba204d58b5dee9bbb00e5ccb&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
