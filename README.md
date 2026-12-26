@@ -9,7 +9,8 @@
 ## 스터디 개요
 
 - **일시:** 미정
-- **회차별 학습량:** #1~#7 강의 2편, #8 강의 3편
+- **기간:** 6주
+- **주차별 학습량:** 강의 3편 (4주차는 2편)
 - **주요 주제:** Autoregressive Model, VAE, Normalizing Flow, GAN, Energy-Based Model, Diffusion Model, Flow Matching
 - **진행 방식:** 매회 강의를 나누어 공부하고, 발표와 토론 내용을 기록합니다.
 
@@ -30,14 +31,14 @@
 | - | 김하종 | 성균관대학교 | 소프트웨어학과 | 1기 | 학회장 |
 | - | 황준민 | 성균관대학교 | 기계공학과 | 3기 | 부학회장 |
 
-## 순서별 발표자
+## 주차별 발표자
 
 강의 제목과 번호는 유튜브 재생목록을 따르며, 제목을 누르면 강의 영상으로 이동합니다. 재생목록에 없는 11강과 15강은 제외했습니다.
 
 <table align="center">
   <thead align="center">
     <tr align="center">
-      <th align="center">순서</th>
+      <th align="center">주차</th>
       <th align="center">강의</th>
       <th align="center">lecture</th>
       <th align="center">자료 링크</th>
@@ -47,12 +48,12 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center" rowspan="2">#1</td>
+      <td align="center" rowspan="3">1주차</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=ebekKZD6mEk">Probability Background</a></td>
       <td align="center">lec_2</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRRENQanpxbzlweVJybWhJVk4yMlN3NEFTWnBqLXNHcE1hNkZxWExkZFNUZmpjP2U9UGw1dzdX&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sea3c3ec2daa34672b9a1215376d92c38&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
-      <td align="center" rowspan="2"><a href="lecture/01/">lecture/01/</a></td>
+      <td align="center" rowspan="3"><a href="lecture/01/">lecture/01/</a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://www.youtube.com/watch?v=9FvcuX99HOs">Autoregressive Models</a></td>
@@ -61,26 +62,24 @@
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">#2</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=A3pCYCQuJEM">Variational Autoencoders 1</a></td>
       <td align="center">lec_4</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQ2V0OFZXSm4xaFFaRExLMWpDVk9FOUFYaHBPb0puY3pIOTg5eHdRZ1BZeTVRP2U9T2VQVGVk&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s56c5b79e7d26416190cb2b58c254e13d&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
-      <td align="center" rowspan="2"><a href="lecture/02/">lecture/02/</a></td>
     </tr>
     <tr>
+      <td align="center" rowspan="3">2주차</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=tH7cP0zGIH4">Variational Autoencoders 2</a></td>
       <td align="center">lec_5</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQVY5NDRoNXBMUFNaZEQ3bW83cDZwR0FkZVBXdHNCV3lNVFVDUEFEWlgwY2VVP2U9UFljT3d3&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s218ef71592e649cf9743ee6a3ba7aa46&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
+      <td align="center" rowspan="3"><a href="lecture/02/">lecture/02/</a></td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">#3</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=CM-Mz2P73y8">Normalizing Flows 1</a></td>
       <td align="center">lec_6</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQVFYV3VKWURfOVM0QUdpQWdQcjJnOEFZZzNLY1BSd0NuY0dFd2pCNTM0SXB3P2U9NmtseFpp&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s896b5d103f604bfd800688080faf683c&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
-      <td align="center" rowspan="2"><a href="lecture/03/">lecture/03/</a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://www.youtube.com/watch?v=qaek_SbJ9Q8">Normalizing Flows 2</a></td>
@@ -89,12 +88,12 @@
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">#4</td>
+      <td align="center" rowspan="3">3주차</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=e-jYlnBRXI0">Generative Adversarial Networks</a></td>
       <td align="center">lec_8</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQ1d5M3lSRVktcVNxeUU4UE5zdVc4NEFXV2NkMjFzbkdaeDZKQTMwRlNPRlNvP2U9ZjNTM1lW&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s917ccb968f114aaaac84f0f36cb96f38&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
-      <td align="center" rowspan="2"><a href="lecture/04/">lecture/04/</a></td>
+      <td align="center" rowspan="3"><a href="lecture/03/">lecture/03/</a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://www.youtube.com/watch?v=8utrlNb_L4M">Energy-Based Models 1</a></td>
@@ -103,40 +102,38 @@
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">#5</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=uqf1W2eYba8">Energy-Based Models 2</a></td>
       <td align="center">lec_10</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRREt5UVdNMWtJRVNMeTlWaXFub2xsSkFUX1psd3dzU3dvSFNwUkp5bExERFJRP2U9M1dqM3E2&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s8c05c9ca42d64804bcbd562aa7a25949&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
-      <td align="center" rowspan="2"><a href="lecture/05/">lecture/05/</a></td>
     </tr>
     <tr>
+      <td align="center" rowspan="2">4주차</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=5zN9cSBeqYc">Denoising Diffusion Probabilistic Models 1</a></td>
       <td align="center">lec_12</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQUw4TnkxZDctYVFvUTktQW81SGd4VkFmdDcwZmFPUGFGRTdKUzUwLUxtekp3P2U9c0VlWHFJ&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sb5dcf00bbf77429a843df80a391e0c55&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
+      <td align="center" rowspan="2"><a href="lecture/04/">lecture/04/</a></td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">#6</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=KbcGfOZuhtw">Denoising Diffusion Probabilistic Models 2</a></td>
       <td align="center">lec_13</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRRDFIUDJ1YVpCX1JwektMUVhrZnZpdkFTLUgxbnJ5NklCbmdEZk1JVl9IM2RjP2U9djB5UGJ4&amp;cid=60562023B6640282&amp;id=60562023B6640282%21saefd1cf59069467f9cca2d05e47ef8af&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
-      <td align="center" rowspan="2"><a href="lecture/06/">lecture/06/</a></td>
     </tr>
     <tr>
+      <td align="center" rowspan="3">5주차</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=NHqolGqioao">Score Matching and Diffusion Models</a></td>
       <td align="center">lec_14</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRQWMzbHgzcjhIa1JMVGx3UW5SM01mZ0FmMTgtazRzV2pZUi1Xb0JnXy1PenhZP2U9dWJNU2dk&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s775cde1cc1af44e4b4e5c109d1dcc7e0&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
+      <td align="center" rowspan="3"><a href="lecture/05/">lecture/05/</a></td>
     </tr>
     <tr>
-      <td align="center" rowspan="2">#7</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=ETeI5Hj3wjE">Conditional Generation / Latent Diffusion</a></td>
       <td align="center">lec_16</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRRG5IZlV1SXBYdlJiVGdhekxLZE8wd0FadVhkS3BCNXFlQjVRVE5CbVJyQ0FBP2U9dVQ2djRU&amp;cid=60562023B6640282&amp;id=60562023B6640282%21s2ef51de7952245efb4e06b32ca74ed30&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
-      <td align="center" rowspan="2"><a href="lecture/07/">lecture/07/</a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://www.youtube.com/watch?v=G5ICvOwUUC4">VDMs / Diffusion in Continuous Time</a></td>
@@ -145,12 +142,12 @@
       <td align="center">미정</td>
     </tr>
     <tr>
-      <td align="center" rowspan="3">#8</td>
+      <td align="center" rowspan="3">6주차</td>
       <td align="center"><a href="https://www.youtube.com/watch?v=hQVuY7Tp55w">Flow Matching</a></td>
       <td align="center">lec_18</td>
       <td align="center"><a href="https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0lRREE3dzdSM3JCblQ3MGppdzZPZzd6a0FSeGxybzB1bi1YR0Y0WnJ2YXRXVlhjP2U9dXBYMXBj&amp;cid=60562023B6640282&amp;id=60562023B6640282%21sd10eefc0b0de4f67bd238b0e8e83bce4&amp;parId=60562023B6640282%21s6facf5ce255248ab8e3a6a4eb357ee90&amp;o=OneUp">Slides</a></td>
       <td align="center">미정</td>
-      <td align="center" rowspan="3"><a href="lecture/08/">lecture/08/</a></td>
+      <td align="center" rowspan="3"><a href="lecture/06/">lecture/06/</a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://www.youtube.com/watch?v=H4htFfe5-CI">Diffusion and Flow Models – Summary</a></td>
@@ -178,19 +175,19 @@
         └── 강의명_발표자이름.md
 ```
 
-- `lecture/`: 순서별 강의 요약, 발표 자료, 핵심 개념 및 질문
+- `lecture/`: 주차별 강의 요약, 발표 자료, 핵심 개념 및 질문
 - `assets/`: README에 사용하는 이미지
 
 ## 자료 업로드 방법
 
-발표자는 본인이 맡은 자료를 해당 순서 폴더에 `.md` 또는 `.pdf` 파일로 업로드합니다.
+발표자는 본인이 맡은 자료를 해당 주차 폴더에 `.md` 또는 `.pdf` 파일로 업로드합니다.
 
 1. `lecture/##/` 폴더에 업로드합니다.
 2. 파일명은 `강의명_이름` 형식을 사용합니다. 예시: `VAE1_홍길동.md`
 3. GitHub에서는 해당 폴더로 이동한 뒤 `Add file` → `Create new file` 또는 `Upload files`를 선택합니다.
 4. 작성이 끝나면 커밋 메시지를 입력해 저장합니다. 로컬에서 작업하는 경우에는 커밋한 뒤 GitHub에 push합니다.
 
-이미 같은 순서에 다른 사람이 올린 파일은 수정하지 말고, 본인 이름으로 새 파일을 만들어 업로드합니다.
+이미 같은 주차에 다른 사람이 올린 파일은 수정하지 말고, 본인 이름으로 새 파일을 만들어 업로드합니다.
 
 ## 기록 가이드
 
